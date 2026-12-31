@@ -2735,6 +2735,7 @@
   "name": "actions-view",
   "url": "https://github.com/abhishekpcnair/actions-view",
   "cat": "web",
+  "demo": "https://abhishekpcnair.github.io/actions-view/",
   "desc": "Shows in the browser which GitHub Actions jobs and steps would run for an event, and the reason for each one."
  }
 ]
