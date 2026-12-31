@@ -2728,6 +2728,7 @@
   "name": "log-view",
   "url": "https://github.com/abhishekpcnair/log-view",
   "cat": "web",
+  "demo": "https://abhishekpcnair.github.io/log-view/",
   "desc": "Opens large log files in a browser tab without uploading them, with search, level filters and a timeline of errors."
  }
 ]
