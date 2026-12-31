@@ -2723,5 +2723,11 @@
   "cat": "web",
   "demo": "https://abhishekpcnair.github.io/compose-view/",
   "desc": "Draws a docker-compose.yml as a wiring diagram in the browser and marks port clashes, missing names and exposed databases."
+ },
+ {
+  "name": "log-view",
+  "url": "https://github.com/abhishekpcnair/log-view",
+  "cat": "web",
+  "desc": "Opens large log files in a browser tab without uploading them, with search, level filters and a timeline of errors."
  }
 ]
