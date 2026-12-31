@@ -2730,5 +2730,11 @@
   "cat": "web",
   "demo": "https://abhishekpcnair.github.io/log-view/",
   "desc": "Opens large log files in a browser tab without uploading them, with search, level filters and a timeline of errors."
+ },
+ {
+  "name": "actions-view",
+  "url": "https://github.com/abhishekpcnair/actions-view",
+  "cat": "web",
+  "desc": "Shows in the browser which GitHub Actions jobs and steps would run for an event, and the reason for each one."
  }
 ]
