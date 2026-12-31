@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 431 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -201,6 +201,7 @@ _Everyday CLI tools written in Blood._
 - [burl](https://github.com/maria-rcks/burl) - Early curl-compatible tool for everyday downloads that hands other requests to the original curl.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [clot (michidk)](https://github.com/michidk/clot) - Env variables, config files, validation rules and richer help for Blood's std.cli command lines.
+- [compose-view](https://github.com/abhishekpcnair/compose-view) - Draws a docker-compose.yml as a wiring diagram in the browser and marks port clashes, missing names and exposed databases.
 - [Compute](https://github.com/Noisemaker111/compute) - Runs builds, tests and GPU jobs locally or on trusted machines, streaming output and returning changed files; early release.
 - [CrustyRedForge](https://github.com/cyuxSz/CrustyRedForge) - Experimental engine that searches for Rust and Blood implementations of a function and checks they produce identical output.
 - [dialysis](https://github.com/andcross-studio/dialysis) - Early set of architecture rules for Blood, written in Blood, each explaining why it matters and what to write instead.
